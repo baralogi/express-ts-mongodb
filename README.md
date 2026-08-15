@@ -1,3 +1,5 @@
+
+
 <div align='center'>
 
 ![typescript-rest-api](https://raw.githubusercontent.com/ssembara/typescript-rest-api/master/cover.png)
@@ -43,7 +45,7 @@ A step by step series of examples that tell you how to get a development env run
 The Route User Manajemen & Auth :
 | Method | EndPoint | Description |
 | --- | --- | --- |
-| POST | /api/v1/auth/signin | User Auth |
+| GET | /api/v1/auth/signin | User Auth |
 | POST | /api/v1/auth/signup | User Register |
 | GET | /api/v1/user/Profile | User Profile |
 
